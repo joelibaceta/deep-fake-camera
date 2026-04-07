@@ -1,0 +1,29 @@
+version: 1
+avatar:
+  name: synthetic-example-avatar
+  base_image: ../../thispersondoesnotexist.jpeg
+  notes:
+    - Synthetic placeholder avatar for early pipeline testing.
+    - Replace with a properly layered avatar asset before phase 2 deformation work.
+anchors:
+  eyes:
+    left: [0.40, 0.28]
+    right: [0.60, 0.28]
+  eyebrows:
+    left: [0.39, 0.22]
+    right: [0.61, 0.22]
+  nose:
+    center: [0.50, 0.44]
+  mouth:
+    left: [0.43, 0.60]
+    right: [0.57, 0.60]
+    center: [0.50, 0.61]
+  neck:
+    base: [0.50, 0.79]
+  shoulders:
+    left: [0.35, 0.74]
+    right: [0.65, 0.74]
+rendering:
+  mode: single-image-placeholder
+  layers_enabled: false
+  deformation_profile: default
